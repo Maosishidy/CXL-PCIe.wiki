@@ -6,5 +6,9 @@
 ![image](https://user-images.githubusercontent.com/51016787/158315975-e413ce45-59d2-42ca-8a86-9d3703033205.png)
  
 3. CXL Device Type
-  CXL主要有三种应用场景。TYPE 1是常用于网卡这类高速缓存设备，它通常只支持io和cache的协议。TYPE 2是常见于GPU, AI等应用的内存加速器，它支持io,cahce,memory三种协议。TYPE 3通常是作为内存缓冲器，常用作内存带宽或者是容量的扩展，它支持io和memory两种协议。不管哪种类型的设备，都要支持io的协议，因为http://CXL.io 是用来 发现，配置，寄存器访问、中断等。我们要配置，访问设备的寄存器，所以要支持io。
+  CXL主要有三种应用场景。
+  TYPE 1是常用于网卡这类高速缓存设备，它通常只支持io和cache的协议。
+  TYPE 2是常见于GPU, AI等应用的内存加速器，它支持io,cahce,memory三种协议。
+  TYPE 3通常是作为内存缓冲器，常用作内存带宽或者是容量的扩展，它支持io和memory两种协议。
+  不管哪种类型的设备，都要支持io的协议，因为CXL.io 是用来 发现，配置，寄存器访 问、中断等。我们要配置，访问设备的寄存器，所以要支持io。
 ![image](https://user-images.githubusercontent.com/51016787/158323387-d523c18c-ba94-483c-a518-905815e5c456.png)
